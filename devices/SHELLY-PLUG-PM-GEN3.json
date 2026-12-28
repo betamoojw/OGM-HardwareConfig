@@ -1,0 +1,18 @@
+{
+  "$schema": "./schema.json",
+  "OpenKnxContentType": "OpenKNX/Device",
+  "OpenKnxFormatVersion": "v1.0.0",
+  "id": "SHELLY-PLUG-PM-GEN3",
+  "name": "Shelly Plug PM Gen3",
+  "no": "0x251A",
+  "vendor": "Shelly",
+  "maintainer": "andrewagner86",
+  "category": "sensor",
+  "formFactor": { "type": "other" },
+  "mcu": "ESP32-C3",
+  "network": ["wlan"],
+  "power": ["ac"],
+  "status": "alpha",
+  "availability": ["device"],
+  "description": "Zwischenstecker mit Leistungsmessung und Netzfrequenz (BL0942), Taste und RGB-LED-Ring, ohne Relais. Mit OpenKNX-Firmware ein KNX-IP-Gerät über WLAN."
+}

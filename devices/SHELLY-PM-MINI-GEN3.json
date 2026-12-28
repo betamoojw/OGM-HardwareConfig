@@ -1,0 +1,18 @@
+{
+  "$schema": "./schema.json",
+  "OpenKnxContentType": "OpenKNX/Device",
+  "OpenKnxFormatVersion": "v1.0.0",
+  "id": "SHELLY-PM-MINI-GEN3",
+  "name": "Shelly PM Mini Gen3",
+  "no": "0x2514",
+  "vendor": "Shelly",
+  "maintainer": "andrewagner86",
+  "category": "sensor",
+  "formFactor": { "type": "up", "frame": false },
+  "mcu": "ESP32-C3",
+  "network": ["wlan"],
+  "power": ["ac"],
+  "status": "alpha",
+  "availability": ["device"],
+  "description": "Unterputz-Leistungsmesser mit einem Messkanal und Netzfrequenz (BL0942), ohne Relais und ohne Schalteingang. Mit OpenKNX-Firmware ein KNX-IP-Gerät über WLAN."
+}

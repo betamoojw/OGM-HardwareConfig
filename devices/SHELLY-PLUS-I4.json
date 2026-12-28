@@ -1,0 +1,18 @@
+{
+  "$schema": "./schema.json",
+  "OpenKnxContentType": "OpenKNX/Device",
+  "OpenKnxFormatVersion": "v1.0.0",
+  "id": "SHELLY-PLUS-I4",
+  "name": "Shelly Plus i4",
+  "no": "0x2504",
+  "vendor": "Shelly",
+  "maintainer": "andrewagner86",
+  "category": "binary-input",
+  "formFactor": { "type": "up", "frame": false },
+  "mcu": "ESP32",
+  "network": ["wlan"],
+  "power": ["ac"],
+  "status": "alpha",
+  "availability": ["device"],
+  "description": "Unterputz-Binäreingang mit vier Schalteingängen, ohne Relais und ohne Leistungsmessung. Mit OpenKNX-Firmware ein KNX-IP-Gerät über WLAN."
+}

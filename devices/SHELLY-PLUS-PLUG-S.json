@@ -1,0 +1,18 @@
+{
+  "$schema": "./schema.json",
+  "OpenKnxContentType": "OpenKNX/Device",
+  "OpenKnxFormatVersion": "v1.0.0",
+  "id": "SHELLY-PLUS-PLUG-S",
+  "name": "Shelly Plus Plug S",
+  "no": "0x2505",
+  "vendor": "Shelly",
+  "maintainer": "andrewagner86",
+  "category": "actuator",
+  "formFactor": { "type": "other" },
+  "mcu": "ESP32",
+  "network": ["wlan"],
+  "power": ["ac"],
+  "status": "alpha",
+  "availability": ["device"],
+  "description": "Zwischenstecker mit einem Relais (bis 12 A), Leistungsmessung (BL0937), Gerätetemperatur, Taste und zwei RGB-Status-LEDs. Mit OpenKNX-Firmware ein KNX-IP-Gerät über WLAN."
+}

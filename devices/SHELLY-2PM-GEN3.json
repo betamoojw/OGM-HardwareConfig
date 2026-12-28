@@ -1,0 +1,18 @@
+{
+  "$schema": "./schema.json",
+  "OpenKnxContentType": "OpenKNX/Device",
+  "OpenKnxFormatVersion": "v1.0.0",
+  "id": "SHELLY-2PM-GEN3",
+  "name": "Shelly 2PM Gen3",
+  "no": "0x2510",
+  "vendor": "Shelly",
+  "maintainer": "andrewagner86",
+  "category": "actuator",
+  "formFactor": { "type": "up", "frame": false },
+  "mcu": "ESP32-C3",
+  "network": ["wlan"],
+  "power": ["ac", "dc"],
+  "status": "alpha",
+  "availability": ["device"],
+  "description": "Unterputz-Schaltaktor mit zwei Relais (je bis 10 A) oder für eine Jalousie, zwei Schalteingängen, Leistungsmessung je Relais mit Netzfrequenz und Leistungsfaktor (ADE7953) und Gerätetemperatur. Mit OpenKNX-Firmware ein KNX-IP-Gerät über WLAN."
+}

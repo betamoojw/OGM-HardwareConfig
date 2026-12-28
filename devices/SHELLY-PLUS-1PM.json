@@ -1,0 +1,18 @@
+{
+  "$schema": "./schema.json",
+  "OpenKnxContentType": "OpenKNX/Device",
+  "OpenKnxFormatVersion": "v1.0.0",
+  "id": "SHELLY-PLUS-1PM",
+  "name": "Shelly Plus 1PM",
+  "no": "0x2501",
+  "vendor": "Shelly",
+  "maintainer": "andrewagner86",
+  "category": "actuator",
+  "formFactor": { "type": "up", "frame": false },
+  "mcu": "ESP32",
+  "network": ["wlan"],
+  "power": ["ac"],
+  "status": "alpha",
+  "availability": ["device"],
+  "description": "Unterputz-Schaltaktor mit einem Relais (bis 16 A), einem Schalteingang, Leistungsmessung (BL0937) und Gerätetemperatur. Mit OpenKNX-Firmware ein KNX-IP-Gerät über WLAN."
+}
